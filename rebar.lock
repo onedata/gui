@@ -14,7 +14,7 @@
   2},
  {<<"ctool">>,
   {git,"ssh://git@git.onedata.org:7999/vfs/ctool.git",
-       {ref,"fc8d43883d6817e5456cfa398c761f87e9bace6b"}},
+       {ref,"f629298097784629fb88cf24b7070db4f246f872"}},
   0},
  {<<"enacl">>,
   {git,"https://github.com/jlouis/enacl",
